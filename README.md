@@ -96,4 +96,4 @@ O cliente pediu Entrega, mas o portão quebrado vem antes. Diga isso com franque
 - O exemplo da clínica é inventado. Os números do kit são contas suas, não promessa de renda.
 - A escada do cliente (de usar IA a sistemas que se cuidam) é a AL1–AL5 do [Futuro 2028](https://linnoff88-dev.github.io/arckhe-consultoria-evolucao/guia/).
 
-Projetos e cursos gratuitos: https://arckhe · Licença MIT.
+Projetos e cursos gratuitos: https://github.com/linnoff88-dev/arckhe-consultoria-evolucao · Licença MIT.
