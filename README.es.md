@@ -1,12 +1,12 @@
 # consultoria-evolucao
 
-[![Consultoría Evolución — vende el diagnóstico](guia/assets/banner-es.jpg)](https://inematds.github.io/consultoria-evolucao/guia/es/)
+[![Consultoría Evolución — vende el diagnóstico](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-consultoria-evolucao/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## Qué es
 
-Kit gratis de INEMA para quienes quieren trabajar con IA **atendiendo a clientes** sin tener que construirlo todo
+Kit gratis de ARCKHÉ AI para quienes quieren trabajar con IA **atendiendo a clientes** sin tener que construirlo todo
 ni estar de guardia cuando algo falla. Cobras el diagnóstico por adelantado. Entregas el plan en una hora como
 máximo y le enseñas al equipo del cliente a implementar y mantener la solución. Después, sigues trabajando con
 el cliente mediante un contrato de evolución continua. No necesitas programar. El kit funciona en la terminal
@@ -26,7 +26,7 @@ entre vender software y enseñar al equipo, y la ruta de 4 encuentros.
 
 ## 📖 Guía de uso
 
-Guía completa (página de presentación y paso a paso): **https://inematds.github.io/consultoria-evolucao/guia/es/**
+Guía completa (página de presentación y paso a paso): **https://linnoff88-dev.github.io/arckhe-consultoria-evolucao/guia/es/**
 
 Cómo empezar desde cero, de la carpeta vacía al primer cliente atendido: [PLAYBOOK.es.md](PLAYBOOK.es.md)
 
@@ -49,7 +49,7 @@ Cómo empezar desde cero, de la carpeta vacía al primer cliente atendido: [PLAY
 ## Empieza en 1 minuto
 
 ```bash
-git clone https://github.com/inematds/consultoria-evolucao && cd consultoria-evolucao
+git clone https://github.com/linnoff88-dev/arckhe-consultoria-evolucao && cd consultoria-evolucao
 python3 -m kit portoes exemplos/clinica/portoes.json
 python3 -m unittest discover -s tests      # 33 pruebas
 ```
@@ -96,6 +96,6 @@ O cliente pediu Entrega, mas o portão quebrado vem antes. Diga isso com franque
 
 - Usa datos del cliente con IA solo si te autoriza y la herramienta tiene desactivado el entrenamiento con esos datos.
 - El caso de la clínica es ficticio. Las cifras del kit salen de tus propios cálculos y no prometen ingresos.
-- Los niveles AL1–AL5 de [Futuro 2028](https://inematds.github.io/futuro2028/guia/) (en portugués) describen cómo avanza el cliente desde usar IA hasta tener sistemas que se mantienen solos.
+- Los niveles AL1–AL5 de [Futuro 2028](https://linnoff88-dev.github.io/arckhe-consultoria-evolucao/guia/) (en portugués) describen cómo avanza el cliente desde usar IA hasta tener sistemas que se mantienen solos.
 
-Proyectos y cursos gratuitos: https://inema.club · Licencia MIT.
+Proyectos y cursos gratuitos: https://arckhe · Licencia MIT.

@@ -1,12 +1,12 @@
 # consultoria-evolucao
 
-[![Consultoria Evolução — venda o diagnóstico](guia/assets/banner.jpg)](https://inematds.github.io/consultoria-evolucao/guia/)
+[![Consultoria Evolução — venda o diagnóstico](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-consultoria-evolucao/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## O que é
 
-Kit grátis do INEMA para quem quer trabalhar com IA **atendendo clientes**, sem virar a pessoa que constrói tudo e
+Kit grátis do ARCKHÉ AI para quem quer trabalhar com IA **atendendo clientes**, sem virar a pessoa que constrói tudo e
 fica de plantão quando quebra. Você vende o diagnóstico (pago, na entrada), entrega o plano em até 1 hora e ensina
 a equipe do cliente a montar e cuidar. Depois, segue com ele num contrato de evolução contínua. Não precisa
 programar: o kit roda no terminal com Python 3 em português; os 4 portões, o formulário de entrada, as frases prontas e a trilha da equipe saem também em inglês e espanhol.
@@ -24,7 +24,7 @@ vender software × ensinar a equipe e a trilha de 4 encontros.
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/consultoria-evolucao/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-consultoria-evolucao/guia/**
 
 Construir do zero, da pasta vazia ao primeiro cliente atendido: [PLAYBOOK.md](PLAYBOOK.md)
 
@@ -47,7 +47,7 @@ Construir do zero, da pasta vazia ao primeiro cliente atendido: [PLAYBOOK.md](PL
 ## Começar em 1 minuto
 
 ```bash
-git clone https://github.com/inematds/consultoria-evolucao && cd consultoria-evolucao
+git clone https://github.com/linnoff88-dev/arckhe-consultoria-evolucao && cd consultoria-evolucao
 python3 -m kit portoes exemplos/clinica/portoes.json
 python3 -m unittest discover -s tests      # 33 testes
 ```
@@ -94,6 +94,6 @@ O cliente pediu Entrega, mas o portão quebrado vem antes. Diga isso com franque
 
 - Dado de cliente só entra em IA com autorização dele e em ferramenta com treino desligado.
 - O exemplo da clínica é inventado. Os números do kit são contas suas, não promessa de renda.
-- A escada do cliente (de usar IA a sistemas que se cuidam) é a AL1–AL5 do [Futuro 2028](https://inematds.github.io/futuro2028/guia/).
+- A escada do cliente (de usar IA a sistemas que se cuidam) é a AL1–AL5 do [Futuro 2028](https://linnoff88-dev.github.io/arckhe-consultoria-evolucao/guia/).
 
-Projetos e cursos gratuitos: https://inema.club · Licença MIT.
+Projetos e cursos gratuitos: https://arckhe · Licença MIT.

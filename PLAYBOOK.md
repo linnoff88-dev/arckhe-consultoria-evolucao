@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](PLAYBOOK.md) · 🇺🇸 [English](PLAYBOOK.en.md) · 🇪🇸 [Español](PLAYBOOK.es.md)**
 
-Guia (o que é e por quê): https://inematds.github.io/consultoria-evolucao/guia/ · Kit: este repositório.
+Guia (o que é e por quê): https://linnoff88-dev.github.io/arckhe-consultoria-evolucao/guia/ · Kit: este repositório.
 
 ## 1. O que você vai construir
 
@@ -65,7 +65,7 @@ empresa da IA de usar os dados para treinar o modelo).
 - **Quem faz:** 🧠 você (ou 🤖 a IA, com o seu sim).
 ```bash
 mkdir -p ~/consultoria && cd ~/consultoria
-git clone https://github.com/inematds/consultoria-evolucao
+git clone https://github.com/linnoff88-dev/arckhe-consultoria-evolucao
 cd consultoria-evolucao && python3 -m unittest discover -s tests
 ```
 - **Conferência:** `python3 -m unittest discover -s tests` → `Ran 33 tests … OK`.
@@ -214,4 +214,4 @@ O kit não tem timer: cada passo roda quando você atende um cliente. O que vale
 - Para quem já montou IA, use o roteiro `docs/diagnostico-ambiente.md` (só ler e mapear; consertar é o passo seguinte).
 - Atenda em inglês ou espanhol: `--lingua en|es` em `portoes`, `entrada` e `resposta`.
 - Leve o cliente pela escada: usar IA → construir agentes → orquestrar → operar sistemas autônomos → sistemas que se
-  aperfeiçoam ([Futuro 2028](https://inematds.github.io/futuro2028/guia/)).
+  aperfeiçoam ([Futuro 2028](https://linnoff88-dev.github.io/arckhe-consultoria-evolucao/guia/)).

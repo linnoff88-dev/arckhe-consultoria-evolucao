@@ -1,12 +1,12 @@
 # consultoria-evolucao
 
-[![Consultoria Evolução — sell the diagnosis](guia/assets/banner-en.jpg)](https://inematds.github.io/consultoria-evolucao/guia/en/)
+[![Consultoria Evolução — sell the diagnosis](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-consultoria-evolucao/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## What it is
 
-A free kit from INEMA for people who want to work with AI **by serving clients**. You can do it without building everything yourself or being on call when something breaks. You sell an upfront diagnosis, deliver the plan within an hour, and teach the client’s team how to set up and maintain the system. Then you keep working with them under an ongoing improvement agreement. You don’t need to code. The kit runs in the terminal with Python 3 in Portuguese; the four gates, the intake form, the ready-made replies and the team track also come in English and Spanish.
+A free kit from ARCKHÉ AI for people who want to work with AI **by serving clients**. You can do it without building everything yourself or being on call when something breaks. You sell an upfront diagnosis, deliver the plan within an hour, and teach the client’s team how to set up and maintain the system. Then you keep working with them under an ongoing improvement agreement. You don’t need to code. The kit runs in the terminal with Python 3 in Portuguese; the four gates, the intake form, the ready-made replies and the team track also come in English and Spanish.
 
 ## Why teach the team instead of selling software
 
@@ -21,7 +21,7 @@ compares selling software with teaching the team, and lays out the 4-session tea
 
 ## 📖 User guide
 
-Full guide (landing page and step-by-step instructions): **https://inematds.github.io/consultoria-evolucao/guia/en/**
+Full guide (landing page and step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-consultoria-evolucao/guia/en/**
 
 Start from scratch, from an empty folder to serving your first client: [PLAYBOOK.en.md](PLAYBOOK.en.md)
 
@@ -44,7 +44,7 @@ Start from scratch, from an empty folder to serving your first client: [PLAYBOOK
 ## Get started in one minute
 
 ```bash
-git clone https://github.com/inematds/consultoria-evolucao && cd consultoria-evolucao
+git clone https://github.com/linnoff88-dev/arckhe-consultoria-evolucao && cd consultoria-evolucao
 python3 -m kit portoes exemplos/clinica/portoes.json
 python3 -m unittest discover -s tests      # 33 tests
 ```
@@ -91,6 +91,6 @@ O cliente pediu Entrega, mas o portão quebrado vem antes. Diga isso com franque
 
 - Use client data with AI only with the client’s permission and only in a tool with model training turned off.
 - The clinic example is fictional. The kit calculates figures from your inputs. It makes no income promises.
-- The client’s path from using AI to running systems that can maintain themselves follows levels AL1–AL5 in [Futuro 2028](https://inematds.github.io/futuro2028/guia/).
+- The client’s path from using AI to running systems that can maintain themselves follows levels AL1–AL5 in [Futuro 2028](https://linnoff88-dev.github.io/arckhe-consultoria-evolucao/guia/).
 
-Free projects and courses at https://inema.club · MIT License.
+Free projects and courses at https://arckhe · MIT License.

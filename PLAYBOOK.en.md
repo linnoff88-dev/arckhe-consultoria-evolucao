@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](PLAYBOOK.md) · 🇺🇸 [English](PLAYBOOK.en.md) · 🇪🇸 [Español](PLAYBOOK.es.md)**
 
-Guide (what it is and why it matters): https://inematds.github.io/consultoria-evolucao/guia/en/ · Kit: this repository.
+Guide (what it is and why it matters): https://linnoff88-dev.github.io/arckhe-consultoria-evolucao/guia/en/ · Kit: this repository.
 
 ## 1. What you’ll build
 
@@ -62,7 +62,7 @@ Use client data in AI tools only with the client’s consent and with training t
 - **Who does it:** 🧠 you (or 🤖 AI, with your approval).
 ```bash
 mkdir -p ~/consultoria && cd ~/consultoria
-git clone https://github.com/inematds/consultoria-evolucao
+git clone https://github.com/linnoff88-dev/arckhe-consultoria-evolucao
 cd consultoria-evolucao && python3 -m unittest discover -s tests
 ```
 - **Check:** `python3 -m unittest discover -s tests` → `Ran 33 tests … OK`.
@@ -218,4 +218,4 @@ The kit has no timer. Run each step as you work with a client. Track these items
 - Practice with the fictional clinic (`exemplos/clinica/`), then try the method with a business you know.
 - For clients who already use AI, follow `docs/diagnostico-ambiente.md` (in Portuguese). Review and map their current setup first. Make fixes in the next step.
 - Work with clients in English or Spanish by using `--lingua en|es` with `portoes`, `entrada`, and `resposta`.
-- Help the client progress from using AI to building agents, coordinating them, running autonomous systems, and working with systems that improve themselves. [Future 2028](https://inematds.github.io/futuro2028/guia/)
+- Help the client progress from using AI to building agents, coordinating them, running autonomous systems, and working with systems that improve themselves. [Future 2028](https://linnoff88-dev.github.io/arckhe-consultoria-evolucao/guia/)

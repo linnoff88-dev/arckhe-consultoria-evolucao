@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](PLAYBOOK.md) · 🇺🇸 [English](PLAYBOOK.en.md) · 🇪🇸 [Español](PLAYBOOK.es.md)**
 
-Guía (qué es y por qué): https://inematds.github.io/consultoria-evolucao/guia/es/ · Kit: este repositorio.
+Guía (qué es y por qué): https://linnoff88-dev.github.io/arckhe-consultoria-evolucao/guia/es/ · Kit: este repositorio.
 
 ## 1. Lo que vas a construir
 
@@ -61,7 +61,7 @@ Solo puedes usar los datos del cliente en una IA con su autorización y con el e
 - **Quién lo hace.** 🧠 Tú (o 🤖 la IA, con tu permiso).
 ```bash
 mkdir -p ~/consultoria && cd ~/consultoria
-git clone https://github.com/inematds/consultoria-evolucao
+git clone https://github.com/linnoff88-dev/arckhe-consultoria-evolucao
 cd consultoria-evolucao && python3 -m unittest discover -s tests
 ```
 - **Verificación.** `python3 -m unittest discover -s tests` → `Ran 33 tests … OK`.
@@ -205,4 +205,4 @@ El kit se ejecuta manualmente cada vez que atiendes a un cliente. Lleva un regis
 - Practica el método con la clínica ficticia (`exemplos/clinica/`) y luego con una empresa que conozcas.
 - Si la empresa ya implementó IA, usa la guía `docs/diagnostico-ambiente.md` (en portugués). En este paso, solo revisa y registra lo que hay. Las correcciones vienen después.
 - Para atender en inglés o español, usa `--lingua en|es` en `portoes`, `entrada` y `resposta`.
-- Acompaña al cliente paso a paso. Empieza por usar IA, luego pasa a construir y orquestar agentes, después a operar sistemas autónomos y, por último, a usar sistemas que se perfeccionan ([Futuro 2028](https://inematds.github.io/futuro2028/guia/)).
+- Acompaña al cliente paso a paso. Empieza por usar IA, luego pasa a construir y orquestar agentes, después a operar sistemas autónomos y, por último, a usar sistemas que se perfeccionan ([Futuro 2028](https://linnoff88-dev.github.io/arckhe-consultoria-evolucao/guia/)).

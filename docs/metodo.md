@@ -40,7 +40,7 @@ O piso é chão, não teto. Comece num valor um pouco desconfortável, entregue 
 
 ## A escada do cliente
 Hoje ele aprende a usar IA; amanhã, a construir agentes; depois, a orquestrar agentes, operar sistemas autônomos e
-sistemas que se aperfeiçoam. É a escada AL1–AL5 do [Futuro 2028](https://inematds.github.io/futuro2028/guia/).
+sistemas que se aperfeiçoam. É a escada AL1–AL5 do [Futuro 2028](https://linnoff88-dev.github.io/arckhe-consultoria-evolucao/guia/).
 Quanto mais você capacita, menos ele precisa de você para executar e mais pronto fica para a próxima descoberta.
 
 ## Sua semana 1
